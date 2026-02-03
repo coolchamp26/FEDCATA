@@ -72,9 +72,8 @@ Key preprocessing steps:
 
 ---
 
-====================
 TEAM DETAILS
-====================
+
 Team Number: e39066
 Team Name: DIET COKE  
 Institution / Organization: NSUT Delhi, NIIT
