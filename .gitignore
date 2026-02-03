@@ -36,3 +36,4 @@ Thumbs.db
 # Logs
 *.log
 cataract-training-dataset.parquet
+cataract-sample.parquet cataract-training-dataset.parquet
