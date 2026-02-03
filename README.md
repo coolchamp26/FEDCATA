@@ -40,7 +40,8 @@ pip install -r requirements.txt
 
 ### Python usage
 ```python
-python test.py
+python test_submission.py
+
 import sys
 sys.path.append("code")
 
