@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.parquet
 
 # Virtual Environment
 .venv/
@@ -34,3 +35,4 @@ Thumbs.db
 
 # Logs
 *.log
+cataract-training-dataset.parquet
